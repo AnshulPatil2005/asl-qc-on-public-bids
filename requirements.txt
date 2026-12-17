@@ -1,0 +1,4 @@
+nibabel
+numpy
+osipy @ git+https://github.com/OSIPI/osipy.git@6e4cee2
+osipy-qc @ git+https://github.com/Jitmisra/osipy-qc.git@2381e2e

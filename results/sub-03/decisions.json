@@ -1,0 +1,15 @@
+{
+  "subject": "sub-03",
+  "m0_tr_s": 3.5,
+  "labeling_efficiency": 0.72,
+  "pld_s": 1.5,
+  "labeling_duration_s": 1.6,
+  "brain_voxels": 16536,
+  "cbf_mean_in_brain": 59.3,
+  "cbf_median_in_brain": 59.8,
+  "negative_fraction": 0.011,
+  "decisions": [
+    "RepetitionTimePreparation is 0 (not a valid TR); used RepetitionTime 3.5 s as the M0 TR",
+    "T1 blood 1650.0 ms, T1 tissue 1330.0 ms, lambda 0.9: white-paper 3T defaults, not stated by the dataset"
+  ]
+}
